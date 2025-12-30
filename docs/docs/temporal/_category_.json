@@ -1,0 +1,8 @@
+{
+  "label": "Temporal",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "description": "Temporal을 활용한 워크플로우 오케스트레이션을 설명합니다."
+  }
+}

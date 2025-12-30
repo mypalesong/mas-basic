@@ -1,0 +1,8 @@
+{
+  "label": "OpenTelemetry",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "OpenTelemetry를 활용한 분산 트레이싱 구현 방법을 설명합니다."
+  }
+}

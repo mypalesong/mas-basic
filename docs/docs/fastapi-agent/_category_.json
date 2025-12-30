@@ -1,0 +1,8 @@
+{
+  "label": "FastAPI Agent",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "description": "FastAPI를 활용한 Agent Service 구축 방법을 설명합니다."
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "label": "아키텍처",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "Multi-Agent System의 전체 아키텍처와 설계 원칙을 설명합니다."
+  }
+}

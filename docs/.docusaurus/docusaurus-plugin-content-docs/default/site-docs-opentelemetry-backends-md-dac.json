@@ -1,0 +1,27 @@
+{
+  "id": "opentelemetry/backends",
+  "title": "백엔드 설정",
+  "description": "OpenTelemetry Collector와 백엔드 서비스(Jaeger, Prometheus, Grafana)를 설정하는 방법을 설명합니다.",
+  "source": "@site/docs/opentelemetry/backends.md",
+  "sourceDirName": "opentelemetry",
+  "slug": "/opentelemetry/backends",
+  "permalink": "/mas-basic/en/docs/opentelemetry/backends",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas-basic/tree/guide/docs/docs/opentelemetry/backends.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "로그 통합",
+    "permalink": "/mas-basic/en/docs/opentelemetry/logging"
+  },
+  "next": {
+    "title": "Temporal",
+    "permalink": "/mas-basic/en/docs/category/temporal"
+  }
+}

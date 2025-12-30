@@ -1,0 +1,27 @@
+{
+  "id": "temporal/advanced-patterns",
+  "title": "고급 패턴",
+  "description": "Temporal에서 사용할 수 있는 고급 워크플로우 패턴을 설명합니다.",
+  "source": "@site/docs/temporal/advanced-patterns.md",
+  "sourceDirName": "temporal",
+  "slug": "/temporal/advanced-patterns",
+  "permalink": "/mas-basic/en/docs/temporal/advanced-patterns",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas-basic/tree/guide/docs/docs/temporal/advanced-patterns.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Temporal 개요",
+    "permalink": "/mas-basic/en/docs/temporal/overview"
+  },
+  "next": {
+    "title": "에러 처리",
+    "permalink": "/mas-basic/en/docs/temporal/error-handling"
+  }
+}

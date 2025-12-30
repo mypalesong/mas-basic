@@ -1,0 +1,27 @@
+{
+  "id": "temporal/error-handling",
+  "title": "에러 처리",
+  "description": "Temporal 워크플로우에서의 에러 처리 및 재시도 전략을 설명합니다.",
+  "source": "@site/docs/temporal/error-handling.md",
+  "sourceDirName": "temporal",
+  "slug": "/temporal/error-handling",
+  "permalink": "/mas-basic/en/docs/temporal/error-handling",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas-basic/tree/guide/docs/docs/temporal/error-handling.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "고급 패턴",
+    "permalink": "/mas-basic/en/docs/temporal/advanced-patterns"
+  },
+  "next": {
+    "title": "시스템 통합",
+    "permalink": "/mas-basic/en/docs/category/시스템-통합"
+  }
+}

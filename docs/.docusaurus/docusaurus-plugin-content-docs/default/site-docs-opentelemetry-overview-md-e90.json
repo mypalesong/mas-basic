@@ -1,0 +1,27 @@
+{
+  "id": "opentelemetry/overview",
+  "title": "OpenTelemetry 개요",
+  "description": "OpenTelemetry를 사용하여 Multi-Agent System의 분산 트레이싱과 관측성을 구현하는 방법을 설명합니다.",
+  "source": "@site/docs/opentelemetry/overview.md",
+  "sourceDirName": "opentelemetry",
+  "slug": "/opentelemetry/overview",
+  "permalink": "/mas-basic/en/docs/opentelemetry/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas-basic/tree/guide/docs/docs/opentelemetry/overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "OpenTelemetry",
+    "permalink": "/mas-basic/en/docs/category/opentelemetry"
+  },
+  "next": {
+    "title": "메트릭 수집",
+    "permalink": "/mas-basic/en/docs/opentelemetry/metrics"
+  }
+}

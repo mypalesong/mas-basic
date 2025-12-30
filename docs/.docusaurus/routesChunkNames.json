@@ -1,0 +1,113 @@
+{
+  "/mas-basic/en/markdown-page-638": {
+    "__comp": "1f391b9e",
+    "__context": {
+      "plugin": "a7456010"
+    },
+    "content": "393be207"
+  },
+  "/mas-basic/en/docs-395": {
+    "__comp": "5e95c892",
+    "__context": {
+      "plugin": "aba21aa0"
+    }
+  },
+  "/mas-basic/en/docs-5aa": {
+    "__comp": "a7bd4aaa",
+    "__props": "d4a27dac"
+  },
+  "/mas-basic/en/docs-8cf": {
+    "__comp": "a94703ab"
+  },
+  "/mas-basic/en/docs/architecture/design-principles-417": {
+    "__comp": "17896441",
+    "content": "ac7198a5"
+  },
+  "/mas-basic/en/docs/architecture/overview-9a6": {
+    "__comp": "17896441",
+    "content": "0b1ac180"
+  },
+  "/mas-basic/en/docs/category/fastapi-agent-c17": {
+    "__comp": "14eb3368",
+    "__props": "92ef3ce7"
+  },
+  "/mas-basic/en/docs/category/opentelemetry-e16": {
+    "__comp": "14eb3368",
+    "__props": "60b5113c"
+  },
+  "/mas-basic/en/docs/category/temporal-c52": {
+    "__comp": "14eb3368",
+    "__props": "eb00eb9d"
+  },
+  "/mas-basic/en/docs/category/시스템-통합-701": {
+    "__comp": "14eb3368",
+    "__props": "378188f4"
+  },
+  "/mas-basic/en/docs/category/아키텍처-9da": {
+    "__comp": "14eb3368",
+    "__props": "42c32e9d"
+  },
+  "/mas-basic/en/docs/fastapi-agent/error-handling-c96": {
+    "__comp": "17896441",
+    "content": "570d4eda"
+  },
+  "/mas-basic/en/docs/fastapi-agent/implementation-d45": {
+    "__comp": "17896441",
+    "content": "782596c6"
+  },
+  "/mas-basic/en/docs/fastapi-agent/overview-dc1": {
+    "__comp": "17896441",
+    "content": "1ccef5ad"
+  },
+  "/mas-basic/en/docs/integration/e2e-tracing-6d1": {
+    "__comp": "17896441",
+    "content": "03560e32"
+  },
+  "/mas-basic/en/docs/integration/monitoring-2e5": {
+    "__comp": "17896441",
+    "content": "4ee951d9"
+  },
+  "/mas-basic/en/docs/integration/overview-d1c": {
+    "__comp": "17896441",
+    "content": "ac90bf12"
+  },
+  "/mas-basic/en/docs/intro-056": {
+    "__comp": "17896441",
+    "content": "0e384e19"
+  },
+  "/mas-basic/en/docs/opentelemetry/backends-b72": {
+    "__comp": "17896441",
+    "content": "dacc54e9"
+  },
+  "/mas-basic/en/docs/opentelemetry/logging-e2e": {
+    "__comp": "17896441",
+    "content": "f41c6b48"
+  },
+  "/mas-basic/en/docs/opentelemetry/metrics-5d2": {
+    "__comp": "17896441",
+    "content": "b5960b04"
+  },
+  "/mas-basic/en/docs/opentelemetry/overview-42e": {
+    "__comp": "17896441",
+    "content": "e90689e2"
+  },
+  "/mas-basic/en/docs/temporal/advanced-patterns-b83": {
+    "__comp": "17896441",
+    "content": "423ba016"
+  },
+  "/mas-basic/en/docs/temporal/error-handling-21c": {
+    "__comp": "17896441",
+    "content": "492b3e18"
+  },
+  "/mas-basic/en/docs/temporal/overview-8ff": {
+    "__comp": "17896441",
+    "content": "771f5a59"
+  },
+  "/mas-basic/en/-06d": {
+    "__comp": "1df93b7f",
+    "__context": {
+      "plugin": "a7456010"
+    },
+    "config": "5e9f5e1a"
+  }
+}

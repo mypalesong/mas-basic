@@ -1,0 +1,27 @@
+{
+  "id": "fastapi-agent/implementation",
+  "title": "에이전트 구현",
+  "description": "FastAPI 기반 에이전트의 핵심 로직 구현 방법을 설명합니다.",
+  "source": "@site/docs/fastapi-agent/implementation.md",
+  "sourceDirName": "fastapi-agent",
+  "slug": "/fastapi-agent/implementation",
+  "permalink": "/mas-basic/en/docs/fastapi-agent/implementation",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas-basic/tree/guide/docs/docs/fastapi-agent/implementation.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "FastAPI Agent 개요",
+    "permalink": "/mas-basic/en/docs/fastapi-agent/overview"
+  },
+  "next": {
+    "title": "예외 처리",
+    "permalink": "/mas-basic/en/docs/fastapi-agent/error-handling"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "opentelemetry/logging",
+  "title": "로그 통합",
+  "description": "OpenTelemetry와 구조화된 로깅을 통합하여 트레이스와 로그를 연결하는 방법을 설명합니다.",
+  "source": "@site/docs/opentelemetry/logging.md",
+  "sourceDirName": "opentelemetry",
+  "slug": "/opentelemetry/logging",
+  "permalink": "/mas-basic/en/docs/opentelemetry/logging",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas-basic/tree/guide/docs/docs/opentelemetry/logging.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "메트릭 수집",
+    "permalink": "/mas-basic/en/docs/opentelemetry/metrics"
+  },
+  "next": {
+    "title": "백엔드 설정",
+    "permalink": "/mas-basic/en/docs/opentelemetry/backends"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "fastapi-agent/overview",
+  "title": "FastAPI Agent 개요",
+  "description": "FastAPI를 사용하여 Multi-Agent System의 에이전트 서비스를 구축하는 방법을 설명합니다.",
+  "source": "@site/docs/fastapi-agent/overview.md",
+  "sourceDirName": "fastapi-agent",
+  "slug": "/fastapi-agent/overview",
+  "permalink": "/mas-basic/en/docs/fastapi-agent/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas-basic/tree/guide/docs/docs/fastapi-agent/overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "FastAPI Agent",
+    "permalink": "/mas-basic/en/docs/category/fastapi-agent"
+  },
+  "next": {
+    "title": "에이전트 구현",
+    "permalink": "/mas-basic/en/docs/fastapi-agent/implementation"
+  }
+}

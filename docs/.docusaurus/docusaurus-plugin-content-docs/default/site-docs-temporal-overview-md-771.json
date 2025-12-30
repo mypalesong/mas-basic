@@ -1,0 +1,27 @@
+{
+  "id": "temporal/overview",
+  "title": "Temporal 개요",
+  "description": "Temporal을 사용하여 Multi-Agent System의 워크플로우를 오케스트레이션하는 방법을 설명합니다.",
+  "source": "@site/docs/temporal/overview.md",
+  "sourceDirName": "temporal",
+  "slug": "/temporal/overview",
+  "permalink": "/mas-basic/en/docs/temporal/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas-basic/tree/guide/docs/docs/temporal/overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Temporal",
+    "permalink": "/mas-basic/en/docs/category/temporal"
+  },
+  "next": {
+    "title": "고급 패턴",
+    "permalink": "/mas-basic/en/docs/temporal/advanced-patterns"
+  }
+}

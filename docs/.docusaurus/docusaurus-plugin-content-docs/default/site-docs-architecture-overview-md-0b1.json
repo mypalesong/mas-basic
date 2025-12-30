@@ -1,0 +1,27 @@
+{
+  "id": "architecture/overview",
+  "title": "아키텍처 개요",
+  "description": "Multi-Agent System의 전체 아키텍처와 각 컴포넌트의 역할을 설명합니다.",
+  "source": "@site/docs/architecture/overview.md",
+  "sourceDirName": "architecture",
+  "slug": "/architecture/overview",
+  "permalink": "/mas-basic/en/docs/architecture/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas-basic/tree/guide/docs/docs/architecture/overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "아키텍처",
+    "permalink": "/mas-basic/en/docs/category/아키텍처"
+  },
+  "next": {
+    "title": "설계 원칙",
+    "permalink": "/mas-basic/en/docs/architecture/design-principles"
+  }
+}

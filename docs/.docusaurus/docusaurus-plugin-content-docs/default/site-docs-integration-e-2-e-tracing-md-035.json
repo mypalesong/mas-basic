@@ -1,0 +1,27 @@
+{
+  "id": "integration/e2e-tracing",
+  "title": "E2E 트레이싱",
+  "description": "Multi-Agent System에서 엔드투엔드 트레이스를 구현하는 방법을 설명합니다.",
+  "source": "@site/docs/integration/e2e-tracing.md",
+  "sourceDirName": "integration",
+  "slug": "/integration/e2e-tracing",
+  "permalink": "/mas-basic/en/docs/integration/e2e-tracing",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas-basic/tree/guide/docs/docs/integration/e2e-tracing.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "시스템 통합 개요",
+    "permalink": "/mas-basic/en/docs/integration/overview"
+  },
+  "next": {
+    "title": "모니터링 대시보드",
+    "permalink": "/mas-basic/en/docs/integration/monitoring"
+  }
+}

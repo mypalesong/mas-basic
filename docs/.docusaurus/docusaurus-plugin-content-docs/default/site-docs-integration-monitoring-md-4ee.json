@@ -1,0 +1,23 @@
+{
+  "id": "integration/monitoring",
+  "title": "모니터링 대시보드",
+  "description": "Grafana를 사용하여 Multi-Agent System을 모니터링하는 대시보드를 구성하는 방법을 설명합니다.",
+  "source": "@site/docs/integration/monitoring.md",
+  "sourceDirName": "integration",
+  "slug": "/integration/monitoring",
+  "permalink": "/mas-basic/en/docs/integration/monitoring",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas-basic/tree/guide/docs/docs/integration/monitoring.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "E2E 트레이싱",
+    "permalink": "/mas-basic/en/docs/integration/e2e-tracing"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "fastapi-agent/error-handling",
+  "title": "예외 처리",
+  "description": "FastAPI 에이전트 서비스에서의 예외 처리 전략을 설명합니다.",
+  "source": "@site/docs/fastapi-agent/error-handling.md",
+  "sourceDirName": "fastapi-agent",
+  "slug": "/fastapi-agent/error-handling",
+  "permalink": "/mas-basic/en/docs/fastapi-agent/error-handling",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas-basic/tree/guide/docs/docs/fastapi-agent/error-handling.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "에이전트 구현",
+    "permalink": "/mas-basic/en/docs/fastapi-agent/implementation"
+  },
+  "next": {
+    "title": "OpenTelemetry",
+    "permalink": "/mas-basic/en/docs/category/opentelemetry"
+  }
+}

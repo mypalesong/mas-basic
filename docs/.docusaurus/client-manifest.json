@@ -1,0 +1,475 @@
+{
+  "entrypoints": [
+    "main"
+  ],
+  "origins": {
+    "237": [
+      237
+    ],
+    "285": [
+      61,
+      401,
+      869,
+      285
+    ],
+    "17896441": [
+      285,
+      869,
+      401
+    ],
+    "main": [
+      354,
+      869,
+      792
+    ],
+    "runtime~main": [
+      792,
+      869,
+      354
+    ],
+    "03560e32": [
+      323
+    ],
+    "0b1ac180": [
+      863
+    ],
+    "0e384e19": [
+      976
+    ],
+    "14eb3368": [
+      869,
+      969
+    ],
+    "1ccef5ad": [
+      883
+    ],
+    "1df93b7f": [
+      869,
+      583
+    ],
+    "1f391b9e": [
+      285,
+      869,
+      61
+    ],
+    "378188f4": [
+      802
+    ],
+    "393be207": [
+      134
+    ],
+    "423ba016": [
+      196
+    ],
+    "42c32e9d": [
+      995
+    ],
+    "492b3e18": [
+      89
+    ],
+    "4ee951d9": [
+      375
+    ],
+    "570d4eda": [
+      55
+    ],
+    "5e95c892": [
+      647
+    ],
+    "60b5113c": [
+      834
+    ],
+    "771f5a59": [
+      276
+    ],
+    "782596c6": [
+      139
+    ],
+    "92ef3ce7": [
+      737
+    ],
+    "a7456010": [
+      235
+    ],
+    "a7bd4aaa": [
+      98
+    ],
+    "a94703ab": [
+      869,
+      48
+    ],
+    "aba21aa0": [
+      742
+    ],
+    "ac7198a5": [
+      826
+    ],
+    "ac90bf12": [
+      757
+    ],
+    "b5960b04": [
+      35
+    ],
+    "d4a27dac": [
+      707
+    ],
+    "dacc54e9": [
+      153
+    ],
+    "e90689e2": [
+      391
+    ],
+    "eb00eb9d": [
+      692
+    ],
+    "f41c6b48": [
+      569
+    ],
+    "styles": [
+      48,
+      61,
+      285,
+      354,
+      401,
+      583,
+      792,
+      969,
+      869
+    ]
+  },
+  "assets": {
+    "35": {
+      "js": [
+        {
+          "file": "assets/js/b5960b04.8f9e7530.js",
+          "hash": "9217a6a381f30289",
+          "publicPath": "/mas-basic/en/assets/js/b5960b04.8f9e7530.js"
+        }
+      ]
+    },
+    "48": {
+      "js": [
+        {
+          "file": "assets/js/a94703ab.3b7563f0.js",
+          "hash": "c256dc5cc5b26fd2",
+          "publicPath": "/mas-basic/en/assets/js/a94703ab.3b7563f0.js"
+        }
+      ]
+    },
+    "55": {
+      "js": [
+        {
+          "file": "assets/js/570d4eda.18c7350a.js",
+          "hash": "a1510015bc40e785",
+          "publicPath": "/mas-basic/en/assets/js/570d4eda.18c7350a.js"
+        }
+      ]
+    },
+    "61": {
+      "js": [
+        {
+          "file": "assets/js/1f391b9e.d5afef97.js",
+          "hash": "2a52b41345642c33",
+          "publicPath": "/mas-basic/en/assets/js/1f391b9e.d5afef97.js"
+        }
+      ]
+    },
+    "89": {
+      "js": [
+        {
+          "file": "assets/js/492b3e18.4ed4c4c7.js",
+          "hash": "0ceacadec5a35ef8",
+          "publicPath": "/mas-basic/en/assets/js/492b3e18.4ed4c4c7.js"
+        }
+      ]
+    },
+    "98": {
+      "js": [
+        {
+          "file": "assets/js/a7bd4aaa.e1d46990.js",
+          "hash": "3366e219205deda2",
+          "publicPath": "/mas-basic/en/assets/js/a7bd4aaa.e1d46990.js"
+        }
+      ]
+    },
+    "134": {
+      "js": [
+        {
+          "file": "assets/js/393be207.dba90e39.js",
+          "hash": "78070f201f053904",
+          "publicPath": "/mas-basic/en/assets/js/393be207.dba90e39.js"
+        }
+      ]
+    },
+    "139": {
+      "js": [
+        {
+          "file": "assets/js/782596c6.259fb235.js",
+          "hash": "c73fdcd582e1a86e",
+          "publicPath": "/mas-basic/en/assets/js/782596c6.259fb235.js"
+        }
+      ]
+    },
+    "153": {
+      "js": [
+        {
+          "file": "assets/js/dacc54e9.1f1ba02c.js",
+          "hash": "0da14e68229bb9db",
+          "publicPath": "/mas-basic/en/assets/js/dacc54e9.1f1ba02c.js"
+        }
+      ]
+    },
+    "196": {
+      "js": [
+        {
+          "file": "assets/js/423ba016.531cce63.js",
+          "hash": "b55cd13ab88cd6f4",
+          "publicPath": "/mas-basic/en/assets/js/423ba016.531cce63.js"
+        }
+      ]
+    },
+    "235": {
+      "js": [
+        {
+          "file": "assets/js/a7456010.0c87bb65.js",
+          "hash": "5149409e5c191b3c",
+          "publicPath": "/mas-basic/en/assets/js/a7456010.0c87bb65.js"
+        }
+      ]
+    },
+    "237": {
+      "js": [
+        {
+          "file": "assets/js/237.0754e089.js",
+          "hash": "047c5fac6abf467b",
+          "publicPath": "/mas-basic/en/assets/js/237.0754e089.js"
+        }
+      ]
+    },
+    "276": {
+      "js": [
+        {
+          "file": "assets/js/771f5a59.182ccf6c.js",
+          "hash": "1cec06d109cad4c5",
+          "publicPath": "/mas-basic/en/assets/js/771f5a59.182ccf6c.js"
+        }
+      ]
+    },
+    "285": {
+      "js": [
+        {
+          "file": "assets/js/285.101cff29.js",
+          "hash": "6ac2294d163c8669",
+          "publicPath": "/mas-basic/en/assets/js/285.101cff29.js"
+        }
+      ]
+    },
+    "323": {
+      "js": [
+        {
+          "file": "assets/js/03560e32.d2e37958.js",
+          "hash": "17e3f728f24f81d6",
+          "publicPath": "/mas-basic/en/assets/js/03560e32.d2e37958.js"
+        }
+      ]
+    },
+    "354": {
+      "js": [
+        {
+          "file": "assets/js/runtime~main.03d55022.js",
+          "hash": "d1cbd9c4893d2d0f",
+          "publicPath": "/mas-basic/en/assets/js/runtime~main.03d55022.js"
+        }
+      ]
+    },
+    "375": {
+      "js": [
+        {
+          "file": "assets/js/4ee951d9.c604ddc4.js",
+          "hash": "9496afea932f8917",
+          "publicPath": "/mas-basic/en/assets/js/4ee951d9.c604ddc4.js"
+        }
+      ]
+    },
+    "391": {
+      "js": [
+        {
+          "file": "assets/js/e90689e2.2afacc4d.js",
+          "hash": "130e81cd03d8d48f",
+          "publicPath": "/mas-basic/en/assets/js/e90689e2.2afacc4d.js"
+        }
+      ]
+    },
+    "401": {
+      "js": [
+        {
+          "file": "assets/js/17896441.0434120f.js",
+          "hash": "c86f9a08e566ab3b",
+          "publicPath": "/mas-basic/en/assets/js/17896441.0434120f.js"
+        }
+      ]
+    },
+    "569": {
+      "js": [
+        {
+          "file": "assets/js/f41c6b48.0a46f4a7.js",
+          "hash": "9c18d9020ae49b0c",
+          "publicPath": "/mas-basic/en/assets/js/f41c6b48.0a46f4a7.js"
+        }
+      ]
+    },
+    "583": {
+      "js": [
+        {
+          "file": "assets/js/1df93b7f.2b5145d9.js",
+          "hash": "58760684bc10f875",
+          "publicPath": "/mas-basic/en/assets/js/1df93b7f.2b5145d9.js"
+        }
+      ]
+    },
+    "647": {
+      "js": [
+        {
+          "file": "assets/js/5e95c892.c695680e.js",
+          "hash": "2efc3ee7e1f13ea0",
+          "publicPath": "/mas-basic/en/assets/js/5e95c892.c695680e.js"
+        }
+      ]
+    },
+    "692": {
+      "js": [
+        {
+          "file": "assets/js/eb00eb9d.5d4fd1b4.js",
+          "hash": "b92b40807421bb25",
+          "publicPath": "/mas-basic/en/assets/js/eb00eb9d.5d4fd1b4.js"
+        }
+      ]
+    },
+    "707": {
+      "js": [
+        {
+          "file": "assets/js/d4a27dac.bacf4ccf.js",
+          "hash": "1ff88c61c725055a",
+          "publicPath": "/mas-basic/en/assets/js/d4a27dac.bacf4ccf.js"
+        }
+      ]
+    },
+    "737": {
+      "js": [
+        {
+          "file": "assets/js/92ef3ce7.ba068cde.js",
+          "hash": "3b1aa717e8c20c65",
+          "publicPath": "/mas-basic/en/assets/js/92ef3ce7.ba068cde.js"
+        }
+      ]
+    },
+    "742": {
+      "js": [
+        {
+          "file": "assets/js/aba21aa0.db338441.js",
+          "hash": "4dd68dcc6cce8d81",
+          "publicPath": "/mas-basic/en/assets/js/aba21aa0.db338441.js"
+        }
+      ]
+    },
+    "757": {
+      "js": [
+        {
+          "file": "assets/js/ac90bf12.abfcff16.js",
+          "hash": "e15516771b147514",
+          "publicPath": "/mas-basic/en/assets/js/ac90bf12.abfcff16.js"
+        }
+      ]
+    },
+    "792": {
+      "js": [
+        {
+          "file": "assets/js/main.9fd96745.js",
+          "hash": "9f49a797bb57bc17",
+          "publicPath": "/mas-basic/en/assets/js/main.9fd96745.js"
+        }
+      ]
+    },
+    "802": {
+      "js": [
+        {
+          "file": "assets/js/378188f4.412fbf47.js",
+          "hash": "961ff8cb0162d59f",
+          "publicPath": "/mas-basic/en/assets/js/378188f4.412fbf47.js"
+        }
+      ]
+    },
+    "826": {
+      "js": [
+        {
+          "file": "assets/js/ac7198a5.7b32941e.js",
+          "hash": "55dcbcdbdc51b4d9",
+          "publicPath": "/mas-basic/en/assets/js/ac7198a5.7b32941e.js"
+        }
+      ]
+    },
+    "834": {
+      "js": [
+        {
+          "file": "assets/js/60b5113c.d5cff8f3.js",
+          "hash": "483f9e7ad942137d",
+          "publicPath": "/mas-basic/en/assets/js/60b5113c.d5cff8f3.js"
+        }
+      ]
+    },
+    "863": {
+      "js": [
+        {
+          "file": "assets/js/0b1ac180.bb2dc68e.js",
+          "hash": "344a8a75c5dc73d5",
+          "publicPath": "/mas-basic/en/assets/js/0b1ac180.bb2dc68e.js"
+        }
+      ]
+    },
+    "869": {
+      "css": [
+        {
+          "file": "assets/css/styles.8c1dd5bc.css",
+          "hash": "726654cab9c4eb4e",
+          "publicPath": "/mas-basic/en/assets/css/styles.8c1dd5bc.css"
+        }
+      ]
+    },
+    "883": {
+      "js": [
+        {
+          "file": "assets/js/1ccef5ad.8b7e71fb.js",
+          "hash": "a0cd074cab89b464",
+          "publicPath": "/mas-basic/en/assets/js/1ccef5ad.8b7e71fb.js"
+        }
+      ]
+    },
+    "969": {
+      "js": [
+        {
+          "file": "assets/js/14eb3368.00ccd7d9.js",
+          "hash": "e6580e8be9be0f13",
+          "publicPath": "/mas-basic/en/assets/js/14eb3368.00ccd7d9.js"
+        }
+      ]
+    },
+    "976": {
+      "js": [
+        {
+          "file": "assets/js/0e384e19.da8501b0.js",
+          "hash": "fc9ccc45fd3464e3",
+          "publicPath": "/mas-basic/en/assets/js/0e384e19.da8501b0.js"
+        }
+      ]
+    },
+    "995": {
+      "js": [
+        {
+          "file": "assets/js/42c32e9d.519b46af.js",
+          "hash": "22371aa454aae6b5",
+          "publicPath": "/mas-basic/en/assets/js/42c32e9d.519b46af.js"
+        }
+      ]
+    }
+  }
+}

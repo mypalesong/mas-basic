@@ -1,0 +1,27 @@
+{
+  "id": "opentelemetry/metrics",
+  "title": "메트릭 수집",
+  "description": "OpenTelemetry를 사용하여 Multi-Agent System의 메트릭을 수집하고 모니터링하는 방법을 설명합니다.",
+  "source": "@site/docs/opentelemetry/metrics.md",
+  "sourceDirName": "opentelemetry",
+  "slug": "/opentelemetry/metrics",
+  "permalink": "/mas-basic/en/docs/opentelemetry/metrics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas-basic/tree/guide/docs/docs/opentelemetry/metrics.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "OpenTelemetry 개요",
+    "permalink": "/mas-basic/en/docs/opentelemetry/overview"
+  },
+  "next": {
+    "title": "로그 통합",
+    "permalink": "/mas-basic/en/docs/opentelemetry/logging"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "integration/overview",
+  "title": "시스템 통합 개요",
+  "description": "FastAPI, OpenTelemetry, Temporal을 통합하여 완전한 Multi-Agent System을 구축하는 방법을 설명합니다.",
+  "source": "@site/docs/integration/overview.md",
+  "sourceDirName": "integration",
+  "slug": "/integration/overview",
+  "permalink": "/mas-basic/en/docs/integration/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas-basic/tree/guide/docs/docs/integration/overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "시스템 통합",
+    "permalink": "/mas-basic/en/docs/category/시스템-통합"
+  },
+  "next": {
+    "title": "E2E 트레이싱",
+    "permalink": "/mas-basic/en/docs/integration/e2e-tracing"
+  }
+}

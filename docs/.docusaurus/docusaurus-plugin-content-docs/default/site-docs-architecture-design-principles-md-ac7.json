@@ -1,0 +1,27 @@
+{
+  "id": "architecture/design-principles",
+  "title": "설계 원칙",
+  "description": "Multi-Agent System을 설계할 때 고려해야 할 핵심 원칙들을 설명합니다.",
+  "source": "@site/docs/architecture/design-principles.md",
+  "sourceDirName": "architecture",
+  "slug": "/architecture/design-principles",
+  "permalink": "/mas-basic/en/docs/architecture/design-principles",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/mas-basic/tree/guide/docs/docs/architecture/design-principles.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "아키텍처 개요",
+    "permalink": "/mas-basic/en/docs/architecture/overview"
+  },
+  "next": {
+    "title": "FastAPI Agent",
+    "permalink": "/mas-basic/en/docs/category/fastapi-agent"
+  }
+}
